@@ -1,0 +1,845 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 12 0 R 15 0 R ]
+>>
+endobj
+2 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 1 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 11466
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 772.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5 Tm /F1 13 Tf 18 TL (NestUp \267 Work Management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 740.5354 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL (Intern Assignment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 720.5354 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5 Tm /F1 13 Tf 18 TL (Work Process Tracker Application) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 708.5354 cm
+Q
+q
+1 0 0 1 57.02362 691.5354 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+%begin table rect clip
+n 0 0 m 114.3071 0 l 114.3071 17 l 4 17 l 1.7888 17 0 15.2112 0 13 c 0 0 l h W* n
+%end table rect clip
+.909804 .380392 .101961 rg
+n 0 17 114.3071 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 3 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8 Tf 11 TL (Any Language) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 120.3071 0 cm
+q
+%begin table rect clip
+n 0 0 m 114.3071 0 l 114.3071 17 l 4 17 l 1.7888 17 0 15.2112 0 13 c 0 0 l h W* n
+%end table rect clip
+.909804 .380392 .101961 rg
+n 0 17 114.3071 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 3 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8 Tf 11 TL (48 Hours) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 240.6142 0 cm
+q
+%begin table rect clip
+n 0 0 m 114.3071 0 l 114.3071 17 l 4 17 l 1.7888 17 0 15.2112 0 13 c 0 0 l h W* n
+%end table rect clip
+.909804 .380392 .101961 rg
+n 0 17 114.3071 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 3 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8 Tf 11 TL (Demo to Founder) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 360.9213 0 cm
+q
+%begin table rect clip
+n 0 0 m 114.3071 0 l 114.3071 17 l 4 17 l 1.7888 17 0 15.2112 0 13 c 0 0 l h W* n
+%end table rect clip
+.909804 .380392 .101961 rg
+n 0 17 114.3071 -17 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 7 3 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8 Tf 11 TL (Fresher Friendly) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 681.5354 cm
+Q
+q
+1 0 0 1 68.0315 565.5354 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 104 cm
+q
+.909804 .380392 .101961 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (What is this?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.70866 68 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 39 Tm /F1 9 Tf 12 TL (Build a web-based work management system that handles task dependencies, member) Tj T* (assignments, and process visualization. You will design and implement the full system \227) Tj T* (from data modelling to a working UI \227 demonstrating your ability to solve real dependency) Tj T* (logic challenges.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 64 cm
+Q
+q
+1 0 0 1 90.70866 64 cm
+Q
+q
+1 0 0 1 0 52 cm
+q
+.909804 .380392 .101961 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Who is this for?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.70866 40 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (A fresher with basic coding knowledge. No domain experience needed. Just logical thinking) Tj T* (and the ability to code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 36 cm
+Q
+q
+1 0 0 1 90.70866 36 cm
+Q
+q
+1 0 0 1 0 24 cm
+q
+.909804 .380392 .101961 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (How to submit?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.70866 0 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (Send your repository link and documentation to the submission email. You will then present) Tj T* (and demo your working application live to the founder \227 walk through the UI and explain) Tj T* (every decision you made.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 555.5354 cm
+Q
+q
+1 0 0 1 57.02362 555.0354 cm
+q
+.5 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 547.8354 cm
+q
+1.2 w
+1 J
+.909804 .380392 .101961 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 516.8354 cm
+q
+BT 1 0 0 1 0 4 Tm 17 TL /F2 13 Tf .909804 .380392 .101961 rg (01 \267 Understand the System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 482.8354 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL (The system you are building has three interconnected layers. Read through each layer carefully before you) Tj T* (start coding \227 your data model and logic must support all three.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 473.8354 cm
+Q
+q
+1 0 0 1 31.1811 382.8354 cm
+q
+.909804 .380392 .101961 rg
+n 0 91 532.9134 -22 re f*
+.960784 .960784 .960784 rg
+n 0 69 532.9134 -23 re f*
+1 1 1 rg
+n 0 46 532.9134 -23 re f*
+.960784 .960784 .960784 rg
+n 0 23 532.9134 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Layer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (What it is) Tj T* ET
+Q
+Q
+q
+1 0 0 1 329.1496 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your job) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Users) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Admins and Members with role-based access) Tj T* ET
+Q
+Q
+q
+1 0 0 1 329.1496 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Auth, login, dashboards per role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Work Items) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Tasks with priority, skills, and assignments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 329.1496 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Create, assign, track progress) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Dependencies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 96.70866 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Links between work items \227 partial or full) Tj T* ET
+Q
+Q
+q
+1 0 0 1 329.1496 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Block/unblock logic, cascade on status change) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.4 w
+n 0 91 m 532.9134 91 l S
+n 0 0 m 532.9134 0 l S
+n 0 0 m 0 91 l S
+n 532.9134 0 m 532.9134 91 l S
+n 0 69 m 532.9134 69 l S
+n 0 46 m 532.9134 46 l S
+n 0 23 m 532.9134 23 l S
+n 90.70866 0 m 90.70866 91 l S
+n 323.1496 0 m 323.1496 91 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 376.8354 cm
+Q
+q
+1 0 0 1 57.02362 350.8354 cm
+q
+BT 1 0 0 1 0 17 Tm -0.084803 Tw 13 TL /F3 9 Tf .333333 .333333 .333333 rg (Important:) Tj /F4 9 Tf ( Dependency types are either partial \(work can start at X% completion of the predecessor\) or full \(predecessor) Tj T* 0 Tw (must be 100% complete\). Your system must support both.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 345.6354 cm
+q
+1.2 w
+1 J
+.909804 .380392 .101961 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 314.6354 cm
+q
+BT 1 0 0 1 0 4 Tm 17 TL /F2 13 Tf .909804 .380392 .101961 rg (02 \267 Sample Data Structure \227 What You Will Work With) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 280.6354 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL (Below is a representative snapshot of the entities in the system. Study this carefully \227 your data model must) Tj T* (capture all these relationships.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 271.6354 cm
+Q
+q
+1 0 0 1 31.1811 88.63543 cm
+q
+.909804 .380392 .101961 rg
+n 0 183 532.9134 -22 re f*
+.960784 .960784 .960784 rg
+n 0 161 532.9134 -23 re f*
+1 1 1 rg
+n 0 138 532.9134 -23 re f*
+.960784 .960784 .960784 rg
+n 0 115 532.9134 -23 re f*
+1 1 1 rg
+n 0 92 532.9134 -23 re f*
+.960784 .960784 .960784 rg
+n 0 69 532.9134 -23 re f*
+1 1 1 rg
+n 0 46 532.9134 -23 re f*
+.960784 .960784 .960784 rg
+n 0 23 532.9134 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 166 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Entity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 166 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Field) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 166 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Type / Values) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 166 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 143 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (User) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 143 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 143 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (admin | member) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 143 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (admin) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 120 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (skills) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 120 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (list of tags) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 120 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (['React','Node']) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Work Item) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 97 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (priority) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 97 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (low | medium | high | critical) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 97 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (high) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 74 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (progress) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 74 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (0 \226 100 %) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 74 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (45%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (blocked | in-progress | done) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 51 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (blocked) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Dependency) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (partial | full) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 28 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (partial at 50%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (threshold) Tj T* ET
+Q
+Q
+q
+1 0 0 1 187.4173 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (integer 0\226100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 380.1732 5 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (50) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.4 w
+n 0 183 m 532.9134 183 l S
+n 0 0 m 532.9134 0 l S
+n 0 0 m 0 183 l S
+n 532.9134 0 m 532.9134 183 l S
+n 0 161 m 532.9134 161 l S
+n 79.37008 138 m 532.9134 138 l S
+n 0 115 m 532.9134 115 l S
+n 79.37008 92 m 532.9134 92 l S
+n 79.37008 69 m 532.9134 69 l S
+n 0 46 m 532.9134 46 l S
+n 79.37008 23 m 532.9134 23 l S
+n 79.37008 0 m 79.37008 183 l S
+n 181.4173 0 m 181.4173 183 l S
+n 374.1732 0 m 374.1732 183 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 84.63543 cm
+Q
+q
+1 0 0 1 57.02362 58.63543 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 17 Tm /F4 9 Tf 13 TL (Note: Work items may form long dependency chains. Circular dependencies must be detected and rejected at creation) Tj T* (time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 53.43543 cm
+q
+1.2 w
+1 J
+.909804 .380392 .101961 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+ 
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+349.3 589.6898 87.2 12 re
+f*
+0 0 0 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 350.3 591.6898 Tm
+(tech\100nestup\056com\056) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 14 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 1 0 R
+>>
+endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2687
+>>
+stream
+Gb!Sn>BAOW(4Q"]3%m@gFrZrp8\5M$`f<"F31[MJf!@/XJOi="6kTh,7chDBF$Pk^*6FEXX`r?9&fJUgE.IDp\PXEXpuC'-P60[e4^?fhi;%=V#;:0c\A*[*pD9GT]T$GYG$I7fI2J"I-OQRZa'gn:oX_SP;utjC`a7Kthuts,1NfT/2ZtLq\A?Z"a)eq.m"&?Ua:7(&+-5C<Z;PYfoFdYm(`kGEkSa<@Gm[$XRnDc+%rhOTmXHLiI`J(/WWgkCC@+?K5Lj4ECYpGGmIjhtrJ3?cH;MIt@'Gr3.EVgqq$bnjQ&C;5+\OMbUaT8(06h1fYWR]OpqgIbRAgl1<LdcjnQ`4;Gfu8o5(THV#+rcFb4E4#dqE'Q#u/T`^q!BM84ZnN*4':egN-^%O!:/`Gjb+OmiT\<1bMB?(JMW:3'eC:0tb@-DI`Yj%Z9*4":%*d["CDb'FuR$-]4d-DldaIC!OA8`r9$BM[9Zi,7;9=0EhnX5"rF!N4acJ'SIF5i]T[UNY[qQGM=PWo*%V`dTjV8<jIEJgTF/\YlcS.5Ga&^JQ4&7rg"e19VLC`$jX*aO]?+gkU(<-^$X70b6?g3,W^r$$KN*S^iVJu9VqVGn-f6mFQ#odq>82s0CZua>6G=i]Ej(K,&66/_03?ekO-W*G:V:/fJcM02KebVVs`FQEAX7\#<3WI0:/I51NE$f%2JeWG]=-h'/W.4CMV`+%:+P"$Bp#Q-Kg_/J97O(MF`+$.jZGZ_tk",lZ4?dg17l2H*/fE#d1R;Pa9rTJ?e(oBuWWknaVQt]H1RfE=-2QI*:/[lj8U[Js.&kHlHPtpI*$Xn.dTT?7%OWW&9`W%peWl\bq>]/#J7J=/i8?7Cm@`&mRNfS)Re:L6)\+<&mm=A5&6?nPa#[X/_]O10Hr$<`U0P#":U0>&I`=7p[@bH,?u/78PJUn?rVpo-RC@B/2^%0I(a(IU_UkRWifLC#4"$Vtm4e+O-Zq3'd'`I^t1nHmZbd=PTCsU$j0#/Wogdi+nEq)b=iQJ(`OWHB_'g?G]AS1t![GQ5^4UE3-535-0to`ki^*:.POm-s!t\CE,dZ!);8_@bguBCE,L$2/]/9-[FDMXIA`TW7lKEN!P62QVae^$nI-h$UmJ])q('q[[Y\gZFqMYAt0JZ=`-cHl+bLHk"0e(m-L8p2OGCt8tVRBP`A>";#1@Ji,H7l3:7*3#6`%.d;r^q^uNb]>\hR9eSVf>RjH45ZL0!%;Hn[fn0BM1jsN$"_ighuJ"S;KQgeXA;;s&q^C'Gthqq`<nc@n:-u$n1ajQhDrWi?N;so$"I"/1k7ZergYd0!$c@c6qbGt#Kk?L#AmU%YXLhB%mdVNFhV(GPZ;N[6[s(^+TB<Q'k7ELT]Qbtf&")6*(F*qL&;<Etb5k_QQ#U_%g:P'$?%P85[]`l-V4;'R6&UPi8*:BV-_CZfQmb3t#DKm=cfX'o:<;PIW#Xq;f!<T,Ib,S$qk4Yuqd0!!Ti"K*NEn$HD.V_btOHisKR.`^#@_LV,h%e1K15toHGfR'nk`-V[0B?AEUNP40j6sn_`oHFZ^"7+G;:n+#Vqm)g?E1X/YC-?e^O`/m\2Pmn2krG*:GUeFh'Y!4ZPSA61V8ihR!J$/:)rWVeLBIGn"&eNYGi_D"?VFPk69/`Mkb3Zh-MjIn<tN"N?fTiE1mgFP0#]][WT)^AEMh"0mM0hBf@nc05BC+?V@5?@Q'QjprL*>FP<ass4CTm;lm(*eTfEL=^+gB^t?&S(E/oa'XQ1PdO:U:%c$\S\]t13)&nQKZSr:=d/N&B^,HSWL$:]Iq@7Ll$9#7NhnM]8,t>'gOs>JbVrn'J\kSJhN_[><r$4r`/EKin7dk7F9pp+6+O@eo^q]([!OlWe8mJSbc$<Bk+8(_D]CFM6$<Y$8P#>=GP&mMk-S!pmLhAa*5:KVM6ILq@YYnEITLp+8rWj@Si%4Uu-(,kU.n+#3Af)4!L#j-m/XebVOQL@+Ea`^qGGQ'(=12;g"PB\I.OsH:X[MC`a#-VCaN4d+(R78LQQn1Gb=N2Z20I5S/s5=h0o*bY)$Xk=4pP+QlR$jKBPj^aX;&6+G05bA2Tto3\Ah'@bC[p#"4&\QYL#B[]T+C/@BgqO3r;+H'ACO;[%P,S`98bmpR\:W.\6Y)eECuB.W<c>-_nU!1P:o5L+;i@!L4*(1:BO0N*47BfXBjCGI;Ms8Y$E)<n^/_C,_O#8Bau1I)FDCP0o7[[p^qo)$3C\;=e5Gc>oLDG46JXo*qlLH$V=D1F;gD(pS/$+nAVHCk/Z($a-Ug]BjK%(W;TT#Ll[KE.[hGhWEN.G>uQ.Y;(UahQ6/$L\5dGKSlI)`*@Ke/#e5r=22*^bE&lcB/s*t<r03"LVI'Lo8bKlq#g<'r^<"@oXh?\G#>!_l_8"CL"T/7$_(Fg];%2?gFg]LH9Knq4+\InJlW'$*B+r_4hAX6q_0!oHu-C/q;!-m:3m2GpYRMNGeW'>i&aR=;,^AcaoU;%)Qklf/9@KqV[-Kigk0pk<fac<UJ:ZX-oPDf7W!<^#E?m/g:6aa.<G-rG+kp6[pBTT;GucY2^X9'0o>9EK'1oXo*0^HqOR'X1_42=P;40KAInP2Fmis_(lQW5Tk(=*r>tJdSLFCX+CG0_%?:0;`_h0A9s4c[j/>[cBHrbhI/JPc2R/-G&mG$kUP43)3Onhpi+MTn~>
+endstream
+endobj
+14 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 14 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 1 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 921
+>>
+stream
+Gau`Q968iG&AII3Hq1YU1B].!<%jZh;ti"@1MPM+F=%f[>`#[UJ,u=KqY+9GQEA[0=LgEN"!Seur#SrIUjRuCYC#4)$En=M7##FY0i-r1I`2iJm*eY`bq,/PRcTG9bN1i8nm]o1GaK;)qcF5*4iAPGNR?/c/J4sa/]=F8DL#-"2ecH;Tt`m9Ha<@J)qW6`qbC<O1luTGf*>EhV:mGpTc@<Q7Lf@cC.gC;WP/fIhXg8e.#RT7;7pUhV9qicY)Te_HteA`fNi-#F,@<p^*?AFc<Wd%#(ncj3JU=A`\Sa^ZPSDhQMNJl8!p)nC9+=ji%>+lXURPh6R+`gi#5Y?GtYGul3CJh1D"/V(J"7efqXiOoZtlUQI!$^l9a0@NE*^[iB.QNlbc_9c[[4fY6IF12j4+L@k0^nXME+ID'2Voq3D2":"R>>73:;.I>slCaMQmI,Pep)nunYj]3)aoa^D=gNc-eK2@Tg0L>dh1E<p'F*5!0Y1!>k"$,'k(h(IVr7N*W<J3d?LZXJr.?n<BR4u"3F+[KMsl^(b[8loRb8!93Q^<5l;rr1qO`s=ijV+@nnbk[sMLF;[Ho4RW,V\SZ7MEf]?07lHmDR(M#7A0B)9nZWo$[rq4;74V"TA"PFm[[u<1#klEiQ:lu5Pm,afi(N3*kElY8HW,9JrHggcCC9bk0mX>l:LkGm+INPGqKt)&^m%(\lX1L`.$k.\Q<TJB6jo![b+^"KuHiqVX@"/mVoptl#3j4[X5,]pjbaCp__>rG@<^,9?2DrSMBZJ2o[1W3'ieT.)?SF#:58&'hV0_QYW4Ndsu`AiP4b)Bd[Hqasa=s_MWHOb*H2g\A?.&/CYbMO"?UlP=mpm8hIMLR&T]2k`+SZiK`aV)K1SR#O;*5biSkna]G1s41s%uiQ0j*k@s@_`9^hQ"Y<a~>
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000088 00000 n 
+0000000127 00000 n 
+0000000176 00000 n 
+0000000451 00000 n 
+0000011970 00000 n 
+0000012077 00000 n 
+0000012184 00000 n 
+0000012296 00000 n 
+0000012415 00000 n 
+0000012531 00000 n 
+0000012615 00000 n 
+0000012817 00000 n 
+0000015597 00000 n 
+0000015671 00000 n 
+0000015873 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 2 0 R
+>>
+startxref
+16886
+%%EOF

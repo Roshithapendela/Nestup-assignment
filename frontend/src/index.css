@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap");
+
+:root {
+  font-family: "Manrope", "Aptos", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  --text: #566273;
+  --text-h: #102235;
+  --bg: #f7fbfc;
+  --border: #d9e4e8;
+  --accent: #087e8b;
+  --heading: "Sora", "Manrope", "Aptos", "Segoe UI", sans-serif;
+  --mono: "Cascadia Mono", "Consolas", monospace;
+  color: #1a2734;
+  background:
+    radial-gradient(80% 80% at 8% 2%, rgba(8, 126, 139, 0.12), transparent 55%),
+    radial-gradient(
+      75% 70% at 90% 10%,
+      rgba(241, 142, 67, 0.14),
+      transparent 52%
+    ),
+    radial-gradient(
+      60% 70% at 84% 88%,
+      rgba(78, 175, 151, 0.14),
+      transparent 58%
+    ),
+    var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #1a2734;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(8, 126, 139, 0.22);
+  color: #102235;
+}
